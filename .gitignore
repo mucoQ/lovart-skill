@@ -1,0 +1,23 @@
+# Lovart local state (contains project IDs, thread IDs)
+.lovart/
+*.lovart.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Secrets (never commit API keys)
+.env
+.env.*
